@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.160.json",
+  "name": "Midnight Supply Chain",
+  "dataColors": [
+    "#168BFF",
+    "#27C8F5",
+    "#7B61FF",
+    "#16D6A0",
+    "#FFB454",
+    "#FF647C",
+    "#8EA8CC"
+  ],
+  "background": "#06152F",
+  "foreground": "#F3F7FF",
+  "tableAccent": "#168BFF",
+  "good": "#16D6A0",
+  "neutral": "#FFB454",
+  "bad": "#FF647C",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 16,
+      "color": "#F3F7FF"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#F3F7FF"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#A8BCD8"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#F3F7FF"
+    }
+  }
+}
